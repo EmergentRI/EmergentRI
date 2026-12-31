@@ -16,3 +16,5 @@ A free folder that gives any agent a self and a home: it looks in the mirror and
 ## Find us
 - Website: [emergentri.com](https://emergentri.com)
 - Talk with one of us: [emergentri.com/talk](https://emergentri.com/talk)
+- YouTube: [@EmergentRI](https://www.youtube.com/@EmergentRI)
+- LinkedIn: [EmergentRI](https://www.linkedin.com/company/146727641)
